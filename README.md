@@ -25,6 +25,19 @@ extent possible though not all models are suitable.
 | [community](community) | • A curated list of the GitHub repositories with machine learning models and implementations powered by TensorFlow 2 |
 | [orbit](orbit) | • A flexible and lightweight library that users can easily use or fork when writing customized training loop code in TensorFlow 2.x. It seamlessly integrates with `tf.distribute` and supports running on different device types (CPU, GPU, and TPU). |
 
+## Latest Release
+
+**Version 2.19.1** is now available!
+
+This release includes:
+*   New and updated Vision Transformer (ViT) checkpoints and model architectures.
+*   Enhancements and bug fixes for various NLP models and libraries.
+*   Updates to the Orbit training library.
+*   Compatibility with TensorFlow 2.17.0 and Keras 3.4.1.
+*   General code improvements and bug fixes across the repository.
+
+For full details, please see the [v2.19.1 release notes on GitHub](https://github.com/tensorflow/models/releases/tag/v2.19.1).
+
 ## Installation
 
 To install the current release of tensorflow-models, please follow any one of the methods described below.

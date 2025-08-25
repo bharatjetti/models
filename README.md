@@ -128,3 +128,6 @@ If you use TensorFlow Model Garden in your research, please cite this repository
   year = {2020}
 }
 ```
+
+## Acknowledgements
+We would like to thank all the contributors and the community for their valuable support and feedback.
